@@ -1,4 +1,5 @@
 import { WalletMultiButton } from "@solana/wallet-adapter-react-ui";
+import LandingPage from "./pages/LandingPage";
 
 function App() {
   return (
@@ -6,6 +7,7 @@ function App() {
       <h1>AI Memecoin Radar</h1>
 
       <WalletMultiButton />
+      <LandingPage />
     </div>
   );
 }
