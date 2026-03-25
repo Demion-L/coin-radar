@@ -1,0 +1,41 @@
+/* ── Gradients that can't be expressed in Tailwind safely ─── */
+.bg-ambient {
+  background:
+    radial-gradient(ellipse 60% 40% at 80% 20%, rgba(0,255,180,0.04) 0%, transparent 60%),
+    radial-gradient(ellipse 50% 60% at 20% 80%, rgba(0,100,255,0.04) 0%, transparent 60%);
+}
+
+.bg-scan-line {
+  background: linear-gradient(90deg, transparent, rgba(0,255,180,0.1), transparent);
+}
+
+.bg-ticker-strip {
+  background: rgba(0,255,180,0.06);
+  border-top: 1px solid rgba(0,255,180,0.2);
+  border-bottom: 1px solid rgba(0,255,180,0.2);
+}
+
+.bg-orb-glow {
+  background: radial-gradient(circle, rgba(0,255,180,0.15) 0%, rgba(0,200,120,0.05) 60%, transparent 100%);
+  box-shadow: 0 0 60px rgba(0,255,180,0.2);
+}
+
+.bg-cta-glow {
+  background: radial-gradient(circle, rgba(0,255,180,0.06) 0%, transparent 70%);
+}
+
+.bg-divider {
+  background: linear-gradient(90deg, transparent, rgba(255,255,255,0.08), transparent);
+}
+
+.top-line-green {
+  background: linear-gradient(90deg, transparent, rgba(0,255,180,0.4), transparent);
+}
+
+.top-line-terminal {
+  background: linear-gradient(90deg, transparent, #00ffb4, transparent);
+}
+
+/* ── Fonts ────────────────────────────────────────────────── */
+.font-mono-custom { font-family: 'Space Mono', monospace; }
+.font-display     { font-family: 'Syne', sans-serif; }

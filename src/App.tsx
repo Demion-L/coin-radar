@@ -1,14 +1,13 @@
-import { WalletMultiButton } from "@solana/wallet-adapter-react-ui";
-import LandingPage from "./pages/LandingPage";
+import { Routes, Route } from "react-router-dom";
+import LandingPage from "@/pages/LandingPage";
+import Dashboard from "@/pages/Dashboard"
 
 function App() {
   return (
-    <div style={{ padding: 40 }}>
-      <h1>AI Memecoin Radar</h1>
-
-      <WalletMultiButton />
-      <LandingPage />
-    </div>
+    <Routes>
+        <Route path="/" element={<LandingPage />} />
+        <Route path="/app" element={<Dashboard />} />
+    </Routes>
   );
 }
 

@@ -1,0 +1,53 @@
+/* ── Layout utilities for landing page sections ───────────── */
+.landing-section {
+  position: relative;
+  z-index: 10;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 1rem;
+}
+
+@media (min-width: 640px) {
+  .landing-section { padding: 0 1.5rem; }
+}
+
+@media (min-width: 1024px) {
+  .landing-section { padding: 0 2.5rem; }
+}
+
+/* ── Divider layout ───────────────────────────────────────── */
+.divider-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 1rem;
+}
+
+@media (min-width: 640px) {
+  .divider-container { padding: 0 1.5rem; }
+}
+
+@media (min-width: 1024px) {
+  .divider-container { padding: 0 2.5rem; }
+}
+
+/* ── Background elements layout ─────────────────────────── */
+.bg-ambient {
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+  z-index: 0;
+}
+
+.bg-scan-line {
+  position: fixed;
+  left: 0;
+  right: 0;
+  height: 1px;
+  pointer-events: none;
+  z-index: 0;
+}
+
+/* ── Navigation layout ───────────────────────────────────── */
+.nav-spacing {
+  padding-top: 60px; /* Account for fixed navigation */
+}
